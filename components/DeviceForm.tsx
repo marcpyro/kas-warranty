@@ -22,8 +22,19 @@ const DeviceForm: React.FC<DeviceFormProps> = ({
   availableCustomers,
   availableDeviceTypes
 }) => {
+  const getVietnamTime = () => {
+    return new Intl.DateTimeFormat('sv-SE', {
+      timeZone: 'Asia/Ho_Chi_Minh',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+    }).format(new Date()).replace('T', ' ');
+  };
+
   const [formData, setFormData] = useState({
-    receiptTime: new Date().toISOString().slice(0, 16).replace('T', ' '),
+    receiptTime: getVietnamTime(),
     deviceType: '',
     modelId: '',
     customerName: '',
