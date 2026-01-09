@@ -1,0 +1,5 @@
+{
+  "name": "Hệ thống Quản lý Thiết bị Bảo hành",
+  "description": "Một nền tảng tập trung để quản lý vòng đời thiết bị bảo hành, từ tiếp nhận, theo dõi trạng thái đến báo cáo phân tích hiệu suất.",
+  "requestFramePermissions": []
+}
